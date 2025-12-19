@@ -18,6 +18,7 @@
     "nodemon": "^3.1.11"
   },
   "rewrites": [
+    {"rootDirectory": "client"},
     { "source": "/(.*)", "destination": "/" }
   ]
 }
